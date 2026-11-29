@@ -48,7 +48,12 @@
   @media (max-width:760px){.navlinks a:not(.cta){display:none}}
   .hero{position:relative;background:var(--near-black);overflow:hidden}
   .hero-bg{position:absolute;inset:0}
-  .hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 0%;opacity:0;transition:opacity 1.2s ease}
+  .hero-bg img{position:absolute;top:0;left:0;width:118%;height:100%;object-fit:cover;object-position:68% 0%;opacity:0;transition:opacity 1.2s ease}
+  .hero-bg img:nth-child(1){object-position:0% 0%}
+  .hero-bg img:nth-child(2){object-position:59% 0%}
+  .hero-bg img:nth-child(3){object-position:100% 0%}
+  .hero-bg img:nth-child(4){object-position:18% 0%}
+  .hero-bg img:nth-child(5){object-position:0% 0%}
   .hero-bg img.active{opacity:1}
   .hero-shade{position:absolute;inset:0;background:linear-gradient(92deg,rgba(8,8,8,.90) 0%,rgba(8,8,8,.80) 38%,rgba(8,8,8,.44) 62%,rgba(8,8,8,.10) 82%,rgba(8,8,8,0) 100%),linear-gradient(to top,rgba(8,8,8,.48) 0%,rgba(8,8,8,0) 36%)}
   .hero::before{content:"";position:absolute;top:0;right:0;width:118px;height:8px;background:var(--black);z-index:4}
@@ -75,7 +80,7 @@
   .hero-dot:focus-visible{outline:3px solid var(--white);outline-offset:2px}
   .hero-dot[aria-current="true"]{background:var(--white)}
   @media (max-width:860px){.hero-arrows{left:16px;bottom:22px}.hero-dots{bottom:40px}}
-  @media (max-width:860px){.hero-grid{min-height:100svh;align-items:end;width:100%}.hero-bg img{object-position:70% 0%}.hero-shade{background:linear-gradient(to top,rgba(8,8,8,.94) 0%,rgba(8,8,8,.84) 48%,rgba(8,8,8,.40) 74%,rgba(8,8,8,.06) 100%)}.hero-text{padding:118px 0 96px}.hero-plate{top:18px;right:16px;bottom:auto}}
+  @media (max-width:860px){.hero-grid{min-height:100svh;align-items:end;width:100%}.hero-bg img:nth-child(1){object-position:50% 0%}.hero-bg img:nth-child(2){object-position:60% 0%}.hero-bg img:nth-child(3){object-position:68% 0%}.hero-bg img:nth-child(4){object-position:54% 0%}.hero-bg img:nth-child(5){object-position:49% 0%}.hero-shade{background:linear-gradient(to top,rgba(8,8,8,.94) 0%,rgba(8,8,8,.84) 48%,rgba(8,8,8,.40) 74%,rgba(8,8,8,.06) 100%)}.hero-text{padding:118px 0 96px}.hero-plate{top:18px;right:16px;bottom:auto}}
   @media (max-width:480px){.hero-plate{font-size:.66rem;letter-spacing:.13em;padding:9px 13px}}
   .band{background:var(--black);color:#e9e9e9;padding:58px 0}
   .band h2{color:var(--white);font-size:clamp(1.35rem,3.4vw,1.8rem);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
